@@ -1,3 +1,3 @@
 # my_python_app
 
-# This is a python application
+# This is python application
